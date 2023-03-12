@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev & npm run tailwind",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev & npm run tailwind",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "tailwind": "npx tailwind -i ./styles/tailwind.css -o ./public/tailwind.css --watch"
   },
